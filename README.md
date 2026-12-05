@@ -26,9 +26,9 @@ Make ComfyUI accessible to everyone, regardless of their technical background. W
 
 | Path | What's there |
 | --- | --- |
-| `content/posts/` | One folder per tutorial: `index.md`, images, and workflow `.json` files |
-| `content/about.md` | The About page |
-| `hugo.toml` | Site settings and menu |
+| `content/posts/` | One folder per tutorial: `index.md` (plus `index.<lang>.md` translations), images, and workflow `.json` files |
+| `content/about.md` | The About page (translations in `about.<lang>.md`) |
+| `hugo.toml` | Site settings, languages and menus |
 | `.github/workflows/hugo.yml` | Builds and publishes the site on every push to `main` |
 
 ## ✍️ Writing a Tutorial Locally
@@ -43,6 +43,24 @@ hugo server -D
 ```
 
 Open http://localhost:1313/comfyui-tutorial/, write the post, set `draft: false`, then commit and push.
+
+## 🌍 Languages
+
+The site is available in English (default, at `/`), Persian (`/fa/`, right-to-left), Spanish (`/es/`), German (`/de/`) and Simplified Chinese (`/zh/`). A language switcher appears in the header.
+
+To translate a tutorial, add a file with the language code next to the original in the same folder:
+
+```
+content/posts/my-tutorial/
+├── index.md       # English
+├── index.fa.md    # Persian
+├── index.es.md    # Spanish
+├── index.de.md    # German
+├── index.zh.md    # Chinese
+└── workflow.json  # shared by all languages
+```
+
+Hugo links the versions automatically. A post only appears in the languages it has been translated into. Site titles, menus and home-page text for each language live under `[languages.*]` in `hugo.toml`.
 
 ## ⭐ Contributing
 

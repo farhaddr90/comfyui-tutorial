@@ -1,30 +1,27 @@
 # The GitHub Actions workflow overrides baseURL at build time,
 # so this only matters for local builds. Update it if you add a custom domain.
 baseURL = 'https://farhaddr90.github.io/comfyui-tutorial/'
-locale = 'en-us'
-title = 'ComfyUI Tutorial – Zero to Hero'
 theme = 'PaperMod'
 enableRobotsTXT = true
+
+# English lives at the site root (/), other languages under /fa/, /es/, /de/, /zh/
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+# Chinese has no spaces between words; this keeps summaries and reading time sensible
+hasCJKLanguage = true
 
 [pagination]
   pagerSize = 10
 
+# Shared by every language; each language below adds its own title, description and home intro
 [params]
-  description = 'A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, from absolute beginner to advanced professional.'
   defaultTheme = 'auto'
+  displayFullLangName = true
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowToc = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
-
-  [params.homeInfoParams]
-    Title = 'ComfyUI Tutorial – Zero to Hero 🚀'
-    Content = '''
-A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, taking you from absolute beginner to advanced professional: nodes, models, LoRAs, samplers, ControlNet, inpainting, video generation, workflow engineering, and API integration.
-
-**Start from zero. Learn every detail. Build without limits.** · [About this project](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
-'''
 
   [[params.socialIcons]]
     name = 'github'
@@ -34,25 +31,166 @@ A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, 
 [outputs]
   home = ['HTML', 'RSS', 'JSON']
 
-[[menu.main]]
-  name = 'Posts'
-  url = '/posts/'
-  weight = 1
-
-[[menu.main]]
-  name = 'Tags'
-  url = '/tags/'
-  weight = 2
-
-[[menu.main]]
-  name = 'Search'
-  url = '/search/'
-  weight = 3
-
-[[menu.main]]
-  name = 'About'
-  url = '/about/'
-  weight = 4
-
 [markup.goldmark.renderer]
   unsafe = true
+
+# ---------------------------------------------------------------------------
+# Languages. To add one: copy a block, change the code, label, weight and
+# texts, then add translated files such as index.<code>.md next to index.md.
+# ---------------------------------------------------------------------------
+
+[languages.en]
+  label = 'English'
+  locale = 'en-us'
+  weight = 1
+  title = 'ComfyUI Tutorial – Zero to Hero'
+  [languages.en.params]
+    description = 'A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, from absolute beginner to advanced professional.'
+    [languages.en.params.homeInfoParams]
+      Title = 'ComfyUI Tutorial – Zero to Hero 🚀'
+      Content = '''
+A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, taking you from absolute beginner to advanced professional: nodes, models, LoRAs, samplers, ControlNet, inpainting, video generation, workflow engineering, and API integration.
+
+**Start from zero. Learn every detail. Build without limits.** · [About this project](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+  [[languages.en.menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 1
+  [[languages.en.menus.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight = 2
+  [[languages.en.menus.main]]
+    name = 'Search'
+    pageRef = '/search'
+    weight = 3
+  [[languages.en.menus.main]]
+    name = 'About'
+    pageRef = '/about'
+    weight = 4
+
+[languages.fa]
+  label = 'فارسی'
+  locale = 'fa-ir'
+  direction = 'rtl'
+  weight = 2
+  title = 'آموزش ComfyUI – از صفر تا قهرمان'
+  [languages.fa.params]
+    description = 'راهنمای جامع، چندزبانه و همیشه به‌روز برای تسلط بر ComfyUI، از مبتدی کامل تا حرفه‌ای پیشرفته.'
+    [languages.fa.params.homeInfoParams]
+      Title = 'آموزش ComfyUI – از صفر تا قهرمان 🚀'
+      Content = '''
+راهنمایی جامع، چندزبانه و همیشه به‌روز برای تسلط بر ComfyUI که شما را از مبتدی کامل به یک حرفه‌ای پیشرفته می‌رساند: نودها، مدل‌ها، LoRAها، سمپلرها، ControlNet، اینپینتینگ، تولید ویدیو، مهندسی ورک‌فلو و یکپارچه‌سازی با API.
+
+**از صفر شروع کنید. همهٔ جزئیات را یاد بگیرید. بدون محدودیت بسازید.** · [دربارهٔ این پروژه](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+  [[languages.fa.menus.main]]
+    name = 'مطالب'
+    pageRef = '/posts'
+    weight = 1
+  [[languages.fa.menus.main]]
+    name = 'برچسب‌ها'
+    pageRef = '/tags'
+    weight = 2
+  [[languages.fa.menus.main]]
+    name = 'جستجو'
+    pageRef = '/search'
+    weight = 3
+  [[languages.fa.menus.main]]
+    name = 'درباره'
+    pageRef = '/about'
+    weight = 4
+
+[languages.es]
+  label = 'Español'
+  locale = 'es-es'
+  weight = 3
+  title = 'Tutorial de ComfyUI – De cero a experto'
+  [languages.es.params]
+    description = 'Una guía completa, multilingüe y en constante actualización para dominar ComfyUI, de principiante absoluto a profesional avanzado.'
+    [languages.es.params.homeInfoParams]
+      Title = 'Tutorial de ComfyUI – De cero a experto 🚀'
+      Content = '''
+Una guía completa, multilingüe y en constante actualización para dominar ComfyUI, que te lleva de principiante absoluto a profesional avanzado: nodos, modelos, LoRAs, samplers, ControlNet, inpainting, generación de vídeo, ingeniería de workflows e integración con la API.
+
+**Empieza desde cero. Aprende cada detalle. Crea sin límites.** · [Sobre este proyecto](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+  [[languages.es.menus.main]]
+    name = 'Artículos'
+    pageRef = '/posts'
+    weight = 1
+  [[languages.es.menus.main]]
+    name = 'Etiquetas'
+    pageRef = '/tags'
+    weight = 2
+  [[languages.es.menus.main]]
+    name = 'Buscar'
+    pageRef = '/search'
+    weight = 3
+  [[languages.es.menus.main]]
+    name = 'Acerca de'
+    pageRef = '/about'
+    weight = 4
+
+[languages.de]
+  label = 'Deutsch'
+  locale = 'de-de'
+  weight = 4
+  title = 'ComfyUI-Tutorial – Vom Einsteiger zum Profi'
+  [languages.de.params]
+    description = 'Ein umfassender, mehrsprachiger und laufend aktualisierter Leitfaden, um ComfyUI zu meistern – vom absoluten Einsteiger zum fortgeschrittenen Profi.'
+    [languages.de.params.homeInfoParams]
+      Title = 'ComfyUI-Tutorial – Vom Einsteiger zum Profi 🚀'
+      Content = '''
+Ein umfassender, mehrsprachiger und laufend aktualisierter Leitfaden, der dich vom absoluten Einsteiger zum fortgeschrittenen Profi in ComfyUI macht: Nodes, Modelle, LoRAs, Sampler, ControlNet, Inpainting, Videogenerierung, Workflow-Engineering und API-Integration.
+
+**Fang bei null an. Lerne jedes Detail. Baue ohne Grenzen.** · [Über dieses Projekt](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+  [[languages.de.menus.main]]
+    name = 'Beiträge'
+    pageRef = '/posts'
+    weight = 1
+  [[languages.de.menus.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight = 2
+  [[languages.de.menus.main]]
+    name = 'Suche'
+    pageRef = '/search'
+    weight = 3
+  [[languages.de.menus.main]]
+    name = 'Über'
+    pageRef = '/about'
+    weight = 4
+
+[languages.zh]
+  label = '简体中文'
+  locale = 'zh-cn'
+  weight = 5
+  title = 'ComfyUI 教程 – 从零到精通'
+  [languages.zh.params]
+    description = '一份全面、多语言、持续更新的 ComfyUI 学习指南，带你从零基础成长为高级专业人士。'
+    [languages.zh.params.homeInfoParams]
+      Title = 'ComfyUI 教程 – 从零到精通 🚀'
+      Content = '''
+一份全面、多语言、持续更新的 ComfyUI 学习指南，带你从零基础成长为高级专业人士：节点、模型、LoRA、采样器、ControlNet、局部重绘、视频生成、工作流工程以及 API 集成。
+
+**从零开始，掌握每个细节，创作无极限。** · [关于本项目](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+  [[languages.zh.menus.main]]
+    name = '文章'
+    pageRef = '/posts'
+    weight = 1
+  [[languages.zh.menus.main]]
+    name = '标签'
+    pageRef = '/tags'
+    weight = 2
+  [[languages.zh.menus.main]]
+    name = '搜索'
+    pageRef = '/search'
+    weight = 3
+  [[languages.zh.menus.main]]
+    name = '关于'
+    pageRef = '/about'
+    weight = 4
