@@ -2,7 +2,7 @@
 # so this only matters for local builds. Update it if you add a custom domain.
 baseURL = 'https://farhaddr90.github.io/comfyui-tutorial/'
 locale = 'en-us'
-title = 'ComfyUI Tutorials'
+title = 'ComfyUI Tutorial – Zero to Hero'
 theme = 'PaperMod'
 enableRobotsTXT = true
 
@@ -10,7 +10,7 @@ enableRobotsTXT = true
   pagerSize = 10
 
 [params]
-  description = 'Step-by-step ComfyUI workflows and notes'
+  description = 'A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, from absolute beginner to advanced professional.'
   defaultTheme = 'auto'
   ShowReadingTime = true
   ShowCodeCopyButtons = true
@@ -19,8 +19,16 @@ enableRobotsTXT = true
   ShowBreadCrumbs = true
 
   [params.homeInfoParams]
-    Title = 'ComfyUI Tutorials'
-    Content = 'Practical, copy-paste-ready ComfyUI workflows.'
+    Title = 'ComfyUI Tutorial – Zero to Hero 🚀'
+    Content = '''
+A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, taking you from absolute beginner to advanced professional: nodes, models, LoRAs, samplers, ControlNet, inpainting, video generation, workflow engineering, and API integration.
+
+**Start from zero. Learn every detail. Build without limits.** · [About this project](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+'''
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/farhaddr90/comfyui-tutorial'
 
 # JSON output powers PaperMod's built-in search page
 [outputs]
@@ -40,6 +48,11 @@ enableRobotsTXT = true
   name = 'Search'
   url = '/search/'
   weight = 3
+
+[[menu.main]]
+  name = 'About'
+  url = '/about/'
+  weight = 4
 
 [markup.goldmark.renderer]
   unsafe = true
