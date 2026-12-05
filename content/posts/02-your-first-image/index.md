@@ -14,14 +14,26 @@ In this part you will generate your first image using the **default workflow** t
 
 | Action | How |
 | --- | --- |
-| Pan | Drag on empty space (or hold Space and move the mouse) |
+| Pan | Drag with the middle mouse button or on empty space (or hold Space and move the mouse) |
 | Zoom | Mouse wheel |
-| Add a node | Double-click empty space and type its name |
+| Fit the whole graph on screen | Press **.** (period) |
+| Add a node | Double-click empty space and type its name. The search suggests nodes that fit, plus your recent and favourite ones |
+| Resize a node | Drag its bottom-right corner |
 | Connect two nodes | Drag from an output dot to a matching input dot |
 | Delete a node | Select it and press Delete |
 | Run the workflow | Click **Run** / **Queue**, or press **Ctrl + Enter** |
 
 Wires are colour-coded by data type, and you can only connect matching types: a purple MODEL output can't plug into a yellow CLIP input.
+
+## The sidebar
+
+The bar on the left edge is your library. Depending on your version it has tabs for:
+
+- **Assets / Queue:** images and videos you've generated
+- **Nodes:** every node, browsable by category
+- **Models:** the models ComfyUI can see
+- **Workflows:** your saved workflows
+- **Templates:** ready-to-run example workflows (see Part 9)
 
 ## The default workflow
 
@@ -69,5 +81,7 @@ The image is also saved to the `output/` folder.
 - Click **Run** again: you get a different image, because the seed changes each time (more on that in Part 3).
 - Change one word in the prompt and compare.
 - Try a wide image: `1216 × 832` on SDXL.
+- Create a new blank workflow and add three nodes using double-click search.
+- Drag one of your generated images onto the canvas and inspect the workflow that comes back.
 
 **Previous:** [Part 1](../01-what-is-comfyui/) · **Next:** [Part 3: Understanding the Core Nodes](../03-core-nodes/)

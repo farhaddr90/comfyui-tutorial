@@ -62,8 +62,8 @@ Chain `Load LoRA` nodes: the MODEL and CLIP outputs of the first go into the sec
 | Garbled or noisy images | Strength too high, or LoRA made for a different base model |
 | Error loading the LoRA | File is not for this model family, or the download was incomplete |
 
-## You've finished the beginner course 🎉
+## You've finished the hands-on basics 🎉
 
-You can now install ComfyUI, generate images from text and from pictures, understand every core node, tune the sampler, and extend models with LoRAs. That's the foundation for everything that comes next: ControlNet, inpainting, upscaling, video, and building your own workflows.
+You can now install ComfyUI, generate images from text and from pictures, understand every core node, tune the sampler, and extend models with LoRAs. Next, step back and see the whole system: the data types, the families of nodes, and what changes when you move from images to video.
 
-**Previous:** [Part 5](../05-image-to-image/) · **All parts:** [Zero to Hero series](../../series/zero-to-hero/)
+**Previous:** [Part 5](../05-image-to-image/) · **Next:** [Part 7: The Mental Model](../07-mental-model/)

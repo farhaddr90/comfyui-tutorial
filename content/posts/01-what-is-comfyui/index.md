@@ -32,7 +32,22 @@ By the end of this part you will have ComfyUI running in your browser and a mode
 
 You also want at least 16 GB of system RAM and plenty of disk space: a single model file is usually 2–7 GB, some much more.
 
-## Three ways to install
+## Cloud or local?
+
+Before installing anything, decide where ComfyUI will run.
+
+| | Comfy Cloud | Local (Desktop, portable or manual) |
+| --- | --- | --- |
+| Setup | None: runs in your browser | Install it and download models yourself |
+| Hardware | Not needed | Your own GPU |
+| Models and custom nodes | Curated, stable selection | Anything from the community, including experimental |
+| Sharing | Share workflows by link | Share `.json` files or images |
+| Cost | Paid usage | Free (you pay for your hardware and electricity) |
+| Best for | Trying ComfyUI without a GPU | Production work, privacy, full control |
+
+Comfy Cloud is the quickest way to start if you don't have a suitable GPU: sign up on [comfy.org](https://www.comfy.org/) and skip the rest of this page. The rest of this course works the same in both; where something only applies to a local install (like folders), it's marked.
+
+## Three ways to install locally
 
 Pick **one**.
 
