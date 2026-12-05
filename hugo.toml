@@ -13,6 +13,12 @@ hasCJKLanguage = true
 [pagination]
   pagerSize = 10
 
+# 'series' groups the step-by-step course parts: /series/zero-to-hero/
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
+  series = 'series'
+
 # Shared by every language; each language below adds its own title, description and home intro
 [params]
   defaultTheme = 'auto'
@@ -52,6 +58,8 @@ hasCJKLanguage = true
 A comprehensive, continuously updated, multilingual guide to mastering ComfyUI, taking you from absolute beginner to advanced professional: nodes, models, LoRAs, samplers, ControlNet, inpainting, video generation, workflow engineering, and API integration.
 
 **Start from zero. Learn every detail. Build without limits.** · [About this project](about/) · [GitHub](https://github.com/farhaddr90/comfyui-tutorial)
+
+👉 **New here? [Start with Part 1: What is ComfyUI and how to install it](posts/01-what-is-comfyui/)**
 '''
   [[languages.en.menus.main]]
     name = 'Posts'
