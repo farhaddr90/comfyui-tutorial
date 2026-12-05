@@ -1,0 +1,45 @@
+# The GitHub Actions workflow overrides baseURL at build time,
+# so this only matters for local builds. Update it if you add a custom domain.
+baseURL = 'https://farhaddr90.github.io/comfyui-tutorial/'
+locale = 'en-us'
+title = 'ComfyUI Tutorials'
+theme = 'PaperMod'
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = 'Step-by-step ComfyUI workflows and notes'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+  [params.homeInfoParams]
+    Title = 'ComfyUI Tutorials'
+    Content = 'Practical, copy-paste-ready ComfyUI workflows.'
+
+# JSON output powers PaperMod's built-in search page
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[[menu.main]]
+  name = 'Posts'
+  url = '/posts/'
+  weight = 1
+
+[[menu.main]]
+  name = 'Tags'
+  url = '/tags/'
+  weight = 2
+
+[[menu.main]]
+  name = 'Search'
+  url = '/search/'
+  weight = 3
+
+[markup.goldmark.renderer]
+  unsafe = true
